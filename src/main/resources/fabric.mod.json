@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "scavatore",
+  "version": "1.0.0",
+  "name": "Scavatore",
+  "description": "Scava un'area col tuo personaggio. Tasto N.",
+  "environment": "client",
+  "entrypoints": { "client": ["it.scavatore.ScavatoreMod"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
